@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport tag makes the page responsive on mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow – Smart Task Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR (same on all pages) -->
+  <header class="navbar">
+    <a href="index.html" class="logo">Task<span>Flow</span></a>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <h1>Organize Your Work. Achieve More.</h1>
+      <p>TaskFlow is a simple task manager that helps you plan your day, set priorities and track deadlines, all in one place.</p>
+      <a href="#dashboard" class="btn btn-light">Get Started</a>
+    </section>
+
+    <!-- DASHBOARD SECTION -->
+    <section id="dashboard" class="container">
+      <h2>My Tasks</h2>
+
+      <!-- Counters: values are filled by JavaScript -->
+      <div class="stats">
+        <div class="stat-card"><span id="count-total">0</span><p>Total</p></div>
+        <div class="stat-card"><span id="count-pending">0</span><p>Pending</p></div>
+        <div class="stat-card"><span id="count-completed">0</span><p>Completed</p></div>
+      </div>
+
+      <!-- ADD TASK FORM -->
+      <form id="task-form" class="card" novalidate>
+        <h3>Add a new task</h3>
+        <label for="task-title">Title</label>
+        <input type="text" id="task-title" placeholder="e.g. Finish HTML assignment">
+
+        <label for="task-desc">Description</label>
+        <textarea id="task-desc" rows="3" placeholder="Short details about the task"></textarea>
+
+        <div class="row">
+          <div>
+            <label for="task-priority">Priority</label>
+            <select id="task-priority">
+              <option value="Low">Low</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+          <div>
+            <label for="task-date">Due date</label>
+            <input type="date" id="task-date">
+          </div>
+        </div>
+
+        <p id="task-error" class="message error" role="alert"></p>
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+
+      <!-- FILTER BUTTONS -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <!-- Task cards are created here by JavaScript -->
+      <div id="task-list" class="task-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 TaskFlow – Smart Task Management System. A Web Development practical project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

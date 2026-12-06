@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Task<span>Flow</span></a>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <form id="login-form" class="card auth-card" novalidate>
+      <h2>Welcome back</h2>
+
+      <label for="login-email">Email</label>
+      <input type="email" id="login-email" placeholder="you@example.com">
+
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" placeholder="Your password">
+
+      <p id="login-message" class="message" role="alert"></p>
+      <button type="submit" class="btn btn-primary">Log In</button>
+      <p class="switch-text">New to TaskFlow? <a href="register.html">Create an account</a></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 TaskFlow – Smart Task Management System. A Web Development practical project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

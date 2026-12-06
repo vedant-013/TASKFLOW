@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register – TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">Task<span>Flow</span></a>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <form id="register-form" class="card auth-card" novalidate>
+      <h2>Create your account</h2>
+
+      <label for="reg-name">Full name</label>
+      <input type="text" id="reg-name" placeholder="Your full name">
+
+      <label for="reg-email">Email</label>
+      <input type="email" id="reg-email" placeholder="you@example.com">
+
+      <label for="reg-password">Password</label>
+      <input type="password" id="reg-password" placeholder="At least 6 characters">
+
+      <label for="reg-confirm">Confirm password</label>
+      <input type="password" id="reg-confirm" placeholder="Type the password again">
+
+      <p id="register-message" class="message" role="alert"></p>
+      <button type="submit" class="btn btn-primary">Create Account</button>
+      <p class="switch-text">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 TaskFlow – Smart Task Management System. A Web Development practical project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
